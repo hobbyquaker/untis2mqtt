@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1
+
+- Dependency update: `ws` 8.23.4, which fixes a security advisory (memory exhaustion through automatic
+  pongs, GHSA-37g9-w4hg-h9qr). The adapter opens a websocket only to your own MQTT broker, and only when the
+  broker address is a `ws://` or `wss://` one; with `mqtt://` it does not concern you. A fresh npm install
+  already got the fixed version, the Docker image did not.
+
 ## 0.3.0
 
 - **Week topics** for dashboards: `<child>/week`, the week of the next school day (after Friday's last
